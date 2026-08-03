@@ -1,0 +1,27 @@
+ACTIVA TU VIDA v2.5 FINAL INTEGRADA
+
+Esta versión conserva Inicio, Dashboard, Evolución y Trabajadores.
+
+MEJORAS PRINCIPALES
+- Comparación general Inicial, Intermedia y Final dentro del Dashboard.
+- Dashboard original conservado debajo de la comparación.
+- Gráficos separados por indicador para no mezclar escalas ni unidades.
+- Resumen ejecutivo de cambios.
+- Riesgo musculoesquelético con cantidad, porcentaje y colores por momento.
+- Actividad física con paleta verde, azul, naranjo y rojo.
+- Evolución individual mediante tarjetas y gráficos independientes.
+- Recomendación automática al final de la ficha individual.
+- Tabla y descarga de recomendaciones para todos los trabajadores.
+
+PARA EJECUTAR
+1. Abra esta carpeta.
+2. Haga doble clic en INICIAR_ACTIVA_TU_VIDA.bat.
+
+También puede usar PowerShell dentro de esta carpeta:
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+
+Para detener la aplicación presione Ctrl + C en la terminal.
+
+IMPORTANTE
+Las recomendaciones son un apoyo automático y deben ser revisadas por el profesional responsable.

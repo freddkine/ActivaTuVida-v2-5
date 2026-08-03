@@ -1,0 +1,35 @@
+ACTIVA TU VIDA v2.6 - INFORME INDIVIDUAL PDF
+
+Se mantuvo íntegra la versión ActivaTuVida_v2_5_FINAL_INTEGRADA y se agregó:
+
+1. Nueva sección "Informe individual" en el menú lateral.
+2. Filtros por área y turno.
+3. Selector individual por nombre e ID del trabajador.
+4. Tarjetas de evolución para dolor, movilidad, handgrip, Sit to Stand y equilibrio.
+5. Gráficos comparativos Inicial - Intermedia - Final.
+6. Tabla completa de resultados por momento de evaluación.
+7. Clasificación automática de la evolución:
+   - Evolución favorable.
+   - Evolución parcialmente favorable.
+   - Evolución mixta.
+   - Evolución estable.
+   - Evolución desfavorable.
+8. Recomendación automática de apoyo profesional.
+9. Botón para descargar un informe individual en PDF.
+10. PDF de dos páginas con:
+    - Identificación del trabajador.
+    - Resumen de indicadores.
+    - Tabla comparativa.
+    - Gráficos de evolución.
+    - Riesgo final.
+    - Conclusión.
+    - Recomendación profesional.
+11. El PDF se genera temporalmente y no se almacena públicamente.
+12. Se agregó reportlab>=4.2 a requirements.txt.
+
+ARCHIVO NUEVO:
+modules/informe_pdf.py
+
+ARCHIVOS MODIFICADOS:
+app.py
+requirements.txt

@@ -1,0 +1,20 @@
+ACTIVA TU VIDA v2 — CARGA DEL EXCEL LONGITUDINAL
+
+Esta versión acepta:
+1. La plantilla antigua "Evaluación Kinésica".
+2. El nuevo Excel "Simulacion_50_Trabajadores_Mineria_Evolucion.xlsx".
+
+El nuevo archivo contiene 50 trabajadores y 150 registros:
+- Inicial
+- Intermedia
+- Final
+
+EJECUCIÓN EN WINDOWS
+
+1. Abre PowerShell dentro de la carpeta del proyecto.
+2. Instala dependencias:
+   python -m pip install -r requirements.txt
+3. Inicia la aplicación:
+   python -m streamlit run app.py
+
+En la barra lateral puedes elegir el momento de evaluación. La opción predeterminada es "Última disponible", para mostrar una sola fila por trabajador y evitar mezclar las tres evaluaciones.
